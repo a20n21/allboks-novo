@@ -10,7 +10,7 @@ const Rotas = () => {
       <Route path='/' element={<PaginaBase />}>
         <Route path='/' element={<Home />} />
         <Route path='/minha-conta' element={<AreaLogada />}>
-            <Route path="pedidos" element={<Pedidos />} />
+            <Route path="cadastrar" element={<Pedidos />} />
          </Route>
       </Route>
     </Routes>)
